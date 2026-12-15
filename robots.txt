@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://60819535-dot.github.io/Sketchly/sitemap.xml
